@@ -1,0 +1,17 @@
+.heart {
+  color: gray;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.heart.liked {
+  color: red;
+}
+.quantity-controls button {
+  width: 30px;
+  height: 30px;
+  font-size: 18px;
+  text-align: center;
+  line-height: 30px;
+  cursor: pointer;
+}
